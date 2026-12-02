@@ -1,0 +1,8 @@
+# Core Python packages for tools/ (render, analyze, loopxfade, solo, audition, barlufs, make_ir, snes). Python 3.9+.
+# install.sh puts them in .venv:   .venv/bin/python -m pip install -r requirements.txt
+# Optional extras, installed only when you want them:
+#   matplotlib            tools/barlufs.py --png (the per-bar loudness chart)
+#   requirements-ear.txt  tools/ear (the listening check; see tools/ear/README.md)
+numpy>=1.22
+scipy>=1.8
+soundfile>=0.12

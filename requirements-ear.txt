@@ -1,0 +1,17 @@
+# Optional: the listening models for tools/ear (CLAP style scorer, AST tagger; the critic needs llama-server, not
+# pip). CPU only: torch comes from the PyTorch CPU index, so no CUDA libraries are downloaded. A few GB.
+# Install into the toolkit venv (or a separate .venv-ear), after requirements.txt:
+#   .venv/bin/python -m pip install -r requirements-ear.txt
+#   .venv/bin/python -m pip install --no-deps -r requirements-ear-nodeps.txt
+# Tested on Python 3.12 with torch 2.12, torchvision 0.27, transformers 4.57.3, librosa 1.0.1, h5py 3.16, pandas 3.0
+# and numpy 2.4. transformers stays at 4.57.3: the CLAP loader needs it.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4
+torchvision>=0.19
+transformers==4.57.3
+safetensors>=0.4
+librosa>=0.10
+h5py>=3.10
+pandas>=2.0
+huggingface-hub>=0.30,<1.0
+wcwidth>=0.2

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.venv-*/
+
+# Your own cues and renders (examples/ holds the one shipped example's code and MIDI)
+cues/*
+!cues/.gitkeep
+*_waveform.png
+*_render.json
+
+# Audio, SoundFonts and models never go in git
+soundfonts/*
+!soundfonts/README.md
+models/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aif
+*.aiff
+*.sf2
+*.sf3
+*.nam
+*.gguf
+*.safetensors
+*.pt
+
+# Work and scratch folders
+work/
+tmp/
+*_work/
+dist/
+*.log
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.env
+.wip/

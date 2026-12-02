@@ -1,0 +1,10 @@
+# Optional, for tools/ear: laion_clap and its small helpers, installed WITHOUT their declared dependencies
+# (laion_clap 1.1.7 pins numpy<2 and pulls in wandb; it runs fine on the versions requirements-ear.txt installs).
+# Install after requirements-ear.txt:   .venv/bin/python -m pip install --no-deps -r requirements-ear-nodeps.txt
+laion_clap==1.1.7
+torchlibrosa==0.1.0
+ftfy==6.3.1
+braceexpand==0.1.7
+webdataset==1.0.2
+wget==3.2
+progressbar==2.5
